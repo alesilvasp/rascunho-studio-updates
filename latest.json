@@ -1,0 +1,6 @@
+{
+  "version": "15.0.0",
+  "package_url": "https://github.com/alesilvasp/rascunho-studio-updates/releases/download/v15.0.0/rascunho_studio_portable_v15.zip",
+  "sha256": "95AEA2B6DB27321707E5AE28AC1A78E096C2188F81E93A8FEFFA9E5AACB3EE20",
+  "notes": "Atualização inicial com correções na geração de agendas, layout de dois dias por página e atualizador online."
+}
