@@ -1,6 +1,6 @@
 {
-  "version": "15.0.0",
-  "package_url": "https://github.com/alesilvasp/rascunho-studio-updates/releases/download/v15.0.0/rascunho_studio_portable_v15.zip",
-  "sha256": "95AEA2B6DB27321707E5AE28AC1A78E096C2188F81E93A8FEFFA9E5AACB3EE20",
-  "notes": "Atualização inicial com correções na geração de agendas, layout de dois dias por página e atualizador online."
+  "version": "16.0.0",
+  "package_url": "https://github.com/alesilvasp/rascunho-studio-updates/releases/download/v16.0.0/rascunho_studio_portable_v16.zip",
+  "sha256": "3F00991701D14716764CF935BE5692D92C9B2EAA95B5671557BC03D3E6D6D588",
+  "notes": "Corrige a exportação em paisagem: uma página A5 por face, respeitando a seleção de um ou dois dias por página."
 }
