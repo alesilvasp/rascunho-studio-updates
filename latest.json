@@ -1,6 +1,6 @@
 {
-  "version": "16.0.1",
-  "package_url": "https://github.com/alesilvasp/rascunho-studio-updates/releases/download/v16.0.1/rascunho_studio_portable_v16_0_1.zip",
-  "sha256": "C81581E6B3F886654A03F528297129CB75E4AD238E9BC2048520A6ABFCB6FFFD",
-  "notes": "Corrige a legibilidade dos pop-ups e permite downloads demorados enquanto houver progresso."
+  "version": "16.0.2",
+  "package_url": "https://github.com/alesilvasp/rascunho-studio-updates/releases/download/v16.0.2/rascunho_studio_portable_v16_0_2.zip",
+  "sha256": "B768EBD1405C004B683B4D61727E0573CC1B621C96815F792CE505AFA878CC8D",
+  "notes": "Corrige a instalação da atualização no Windows e evita consultas ao manifesto em cache."
 }
