@@ -1,6 +1,6 @@
 {
-  "version": "16.0.7",
-  "package_url": "https://github.com/alesilvasp/rascunho-studio-updates/releases/download/v16.0.7/rascunho_studio_portable_v16_0_7.zip",
-  "sha256": "8A88F65611B19D45DA4ADDB8633F11A72ED8658D4AE4B127FC081D15B11D391B",
-  "notes": "Alinha a arte avulsa em paisagem no lado da frente ou do verso."
+  "version": "16.0.8",
+  "package_url": "https://github.com/alesilvasp/rascunho-studio-updates/releases/download/v16.0.8/rascunho_studio_portable_v16_0_8.zip",
+  "sha256": "3E9CBA75B9368C12BBD1739EB566196BB0F6B2BD901BE24ABD791A3D6596D890",
+  "notes": "Artes independentes nas duas metades de uma face e orientação em um único seletor."
 }
