@@ -1,6 +1,6 @@
 {
-  "version": "16.0.8",
-  "package_url": "https://github.com/alesilvasp/rascunho-studio-updates/releases/download/v16.0.8/rascunho_studio_portable_v16_0_8.zip",
-  "sha256": "3E9CBA75B9368C12BBD1739EB566196BB0F6B2BD901BE24ABD791A3D6596D890",
-  "notes": "Artes independentes nas duas metades de uma face e orientação em um único seletor."
+  "version": "16.0.9",
+  "package_url": "https://github.com/alesilvasp/rascunho-studio-updates/releases/download/v16.0.9/rascunho_studio_portable_v16_0_9.zip",
+  "sha256": "DFEDE273261A773E3FD7DB3CDE321248D5AF21284F53B31EC2817EE7E1D12D0F",
+  "notes": "Prévia durante o arraste, destaque do destino e soltura por metade."
 }
