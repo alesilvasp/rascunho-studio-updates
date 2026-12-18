@@ -1,6 +1,6 @@
 {
-  "version": "16.0.5",
-  "package_url": "https://github.com/alesilvasp/rascunho-studio-updates/releases/download/v16.0.5/rascunho_studio_portable_v16_0_5.zip",
-  "sha256": "ABE888E47E63F89F77F2D2FDD614843D63A1CA4D26BF4A6B9530019773F31424",
-  "notes": "Corrige o reinício após a atualização e avisa se a instalação falhar."
+  "version": "16.0.6",
+  "package_url": "https://github.com/alesilvasp/rascunho-studio-updates/releases/download/v16.0.6/rascunho_studio_portable_v16_0_6.zip",
+  "sha256": "5AAB963D46B43E451C10DDED2749D259EE7D66D1926D15201ABA0A364E2A9177",
+  "notes": "Libera a orientação do miolo na barra superior e alinha o último dia avulso."
 }
