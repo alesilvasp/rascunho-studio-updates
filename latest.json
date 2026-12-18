@@ -1,6 +1,6 @@
 {
-  "version": "16.0.0",
-  "package_url": "https://github.com/alesilvasp/rascunho-studio-updates/releases/download/v16.0.0/rascunho_studio_portable_v16.zip",
-  "sha256": "3F00991701D14716764CF935BE5692D92C9B2EAA95B5671557BC03D3E6D6D588",
-  "notes": "Corrige a exportação em paisagem: uma página A5 por face, respeitando a seleção de um ou dois dias por página."
+  "version": "16.0.1",
+  "package_url": "https://github.com/alesilvasp/rascunho-studio-updates/releases/download/v16.0.1/rascunho_studio_portable_v16_0_1.zip",
+  "sha256": "C81581E6B3F886654A03F528297129CB75E4AD238E9BC2048520A6ABFCB6FFFD",
+  "notes": "Corrige a legibilidade dos pop-ups e permite downloads demorados enquanto houver progresso."
 }
