@@ -1,6 +1,6 @@
 {
-  "version": "16.0.11",
-  "package_url": "https://github.com/alesilvasp/rascunho-studio-updates/releases/download/v16.0.11/rascunho_studio_portable_v16_0_11.zip",
-  "sha256": "FA2BA2D4D3CD164FB4432DD9184935FBDDDDB494E5C3D127BE28892441834D24",
-  "notes": "Revê menus, tipografia, botões, paleta, painéis e controles do canvas."
+  "version": "16.0.12",
+  "package_url": "https://github.com/alesilvasp/rascunho-studio-updates/releases/download/v16.0.12/rascunho_studio_portable_v16_0_12.zip",
+  "sha256": "C33092653014BD27E11F79B1104A734E91B8942FB5E85D5EEB446A44CA5C745D",
+  "notes": "Protege alterações pendentes e arquivos originais e melhora a orientação nos menus de exportação."
 }
