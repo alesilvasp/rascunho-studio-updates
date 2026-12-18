@@ -1,6 +1,6 @@
 {
-  "version": "16.0.6",
-  "package_url": "https://github.com/alesilvasp/rascunho-studio-updates/releases/download/v16.0.6/rascunho_studio_portable_v16_0_6.zip",
-  "sha256": "5AAB963D46B43E451C10DDED2749D259EE7D66D1926D15201ABA0A364E2A9177",
-  "notes": "Libera a orientação do miolo na barra superior e alinha o último dia avulso."
+  "version": "16.0.7",
+  "package_url": "https://github.com/alesilvasp/rascunho-studio-updates/releases/download/v16.0.7/rascunho_studio_portable_v16_0_7.zip",
+  "sha256": "8A88F65611B19D45DA4ADDB8633F11A72ED8658D4AE4B127FC081D15B11D391B",
+  "notes": "Alinha a arte avulsa em paisagem no lado da frente ou do verso."
 }
