@@ -1,6 +1,6 @@
 {
-  "version": "16.0.3",
-  "package_url": "https://github.com/alesilvasp/rascunho-studio-updates/releases/download/v16.0.3/rascunho_studio_portable_v16_0_3.zip",
-  "sha256": "5BDD876EB05121557CFC163D335221328AB8BFD536EEAFECF6E9F4371B2CDF82",
-  "notes": "Atualiza os arquivos na mesma pasta, sem renomear diretórios em uso."
+  "version": "16.0.4",
+  "package_url": "https://github.com/alesilvasp/rascunho-studio-updates/releases/download/v16.0.4/rascunho_studio_portable_v16_0_4.zip",
+  "sha256": "40C2118DA7E7C97E2FA83C80A49774CDEB3C9ACB9E163B3E7BAB8F5AA32B3558",
+  "notes": "Adiciona orientação para miolos e exportação A4 para corte ou A5 direto."
 }
