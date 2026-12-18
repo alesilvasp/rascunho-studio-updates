@@ -1,6 +1,6 @@
 {
-  "version": "16.0.10",
-  "package_url": "https://github.com/alesilvasp/rascunho-studio-updates/releases/download/v16.0.10/rascunho_studio_portable_v16_0_10.zip",
-  "sha256": "205FAF33915AF098534FE0DF9C30B49FBEEC2015252B85894C24CBA89ACE8529",
-  "notes": "Arraste para a metade livre ao lado da arte existente em paisagem."
+  "version": "16.0.11",
+  "package_url": "https://github.com/alesilvasp/rascunho-studio-updates/releases/download/v16.0.11/rascunho_studio_portable_v16_0_11.zip",
+  "sha256": "FA2BA2D4D3CD164FB4432DD9184935FBDDDDB494E5C3D127BE28892441834D24",
+  "notes": "Revê menus, tipografia, botões, paleta, painéis e controles do canvas."
 }
